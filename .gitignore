@@ -1,0 +1,10 @@
+build/
+waf
+.waf-*
+*.o
+*.so
+*.pcap
+*.tr
+*.xml
+*.anim
+bin/
